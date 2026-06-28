@@ -1,0 +1,18 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+venv/
+.env
+backend/staticfiles/
+backend/media/**
+!backend/media/.gitkeep
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Misc
+.DS_Store
+*.log
