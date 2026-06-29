@@ -221,14 +221,7 @@ Frontend runs at `http://localhost:3000/`.
 
 ### Demo credentials (after `seed_demo_data`)
 | Role | Email | Password |
-|---|---|---|
-| Admin | admin@portal.com | Admin@1234 |
-| Client | client1@portal.com | Client@1234 |
-| Client | client2@portal.com | Client@1234 |
-| Developer | dev1@portal.com | Dev@1234 |
-| Developer | dev2@portal.com | Dev@1234 |
 
----
 
 ## 7. Running Tests
 
