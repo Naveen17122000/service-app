@@ -11,6 +11,36 @@ decision. Everything described here is already implemented in the `backend/` and
 
 ---
 
+## Visual Reference
+
+Use these reference images to understand the application structure before running
+or deploying the project.
+
+### System Architecture
+
+![Service Portal system architecture](docs/reference-images/system-architecture.svg)
+
+The frontend React application communicates with the Django REST API using JWT
+authentication. The backend can run locally with SQLite or be configured for
+MySQL in deployment environments.
+
+### Role-Based Workflow
+
+![Service Portal role-based workflow](docs/reference-images/role-flow.svg)
+
+The application has separate workflows for clients, admins, and developers.
+Each role sees only the actions allowed by backend RBAC rules.
+
+### Service Request Lifecycle
+
+![Service request lifecycle](docs/reference-images/request-lifecycle.svg)
+
+Service requests move through validated status transitions from `open` to
+`closed`. Resolution notes are required before a request can be marked
+`resolved`.
+
+---
+
 ## 1. Architecture Overview
 
 ```
