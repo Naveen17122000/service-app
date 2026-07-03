@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+  <title id="title">Service Portal Role Flow</title>
+  <desc id="desc">Client, admin, and developer users interact with service requests through separate role-specific workflows.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f5f7fb; }
+      .card { fill: #ffffff; stroke: #d8e0ee; stroke-width: 2; }
+      .client { fill: #2563eb; }
+      .admin { fill: #7c3aed; }
+      .dev { fill: #0f9f6e; }
+      .text { fill: #102033; font-family: Arial, Helvetica, sans-serif; }
+      .muted { fill: #5f6f86; font-family: Arial, Helvetica, sans-serif; }
+      .line { stroke: #5f6f86; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#5f6f86" />
+    </marker>
+  </defs>
+  <rect class="bg" width="1100" height="520" rx="24" />
+  <text class="text" x="60" y="70" font-size="34" font-weight="700">Role-Based Workflow</text>
+  <text class="muted" x="60" y="105" font-size="18">Each dashboard exposes only the actions allowed for that role</text>
+
+  <rect class="card" x="70" y="165" width="260" height="210" rx="16" />
+  <rect class="client" x="95" y="190" width="86" height="34" rx="17" />
+  <text fill="#ffffff" x="118" y="213" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Client</text>
+  <text class="text" x="95" y="265" font-size="22" font-weight="700">Submit Request</text>
+  <text class="muted" x="95" y="300" font-size="17">Create requests</text>
+  <text class="muted" x="95" y="328" font-size="17">Upload attachments</text>
+  <text class="muted" x="95" y="356" font-size="17">Track status updates</text>
+
+  <rect class="card" x="420" y="165" width="260" height="210" rx="16" />
+  <rect class="admin" x="445" y="190" width="86" height="34" rx="17" />
+  <text fill="#ffffff" x="466" y="213" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Admin</text>
+  <text class="text" x="445" y="265" font-size="22" font-weight="700">Manage Queue</text>
+  <text class="muted" x="445" y="300" font-size="17">Assign developers</text>
+  <text class="muted" x="445" y="328" font-size="17">Review analytics</text>
+  <text class="muted" x="445" y="356" font-size="17">Manage projects</text>
+
+  <rect class="card" x="770" y="165" width="260" height="210" rx="16" />
+  <rect class="dev" x="795" y="190" width="108" height="34" rx="17" />
+  <text fill="#ffffff" x="814" y="213" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Developer</text>
+  <text class="text" x="795" y="265" font-size="22" font-weight="700">Resolve Work</text>
+  <text class="muted" x="795" y="300" font-size="17">View assigned items</text>
+  <text class="muted" x="795" y="328" font-size="17">Update status</text>
+  <text class="muted" x="795" y="356" font-size="17">Add resolution notes</text>
+
+  <path class="line" d="M330 270 H405" />
+  <path class="line" d="M680 270 H755" />
+  <path class="line" d="M900 375 C900 445 200 445 200 382" />
+  <text class="muted" x="350" y="250" font-size="15">Review</text>
+  <text class="muted" x="700" y="250" font-size="15">Assign</text>
+  <text class="muted" x="475" y="455" font-size="15">Notifications and activity log keep every role updated</text>
+</svg>

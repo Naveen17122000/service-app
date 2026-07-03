@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+  <title id="title">Service Portal System Architecture</title>
+  <desc id="desc">React frontend connects to Django REST API using JWT authentication. Django reads and writes application data through SQLite or MySQL.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f5f7fb; }
+      .card { fill: #ffffff; stroke: #d8e0ee; stroke-width: 2; }
+      .primary { fill: #2563eb; }
+      .green { fill: #0f9f6e; }
+      .amber { fill: #d97706; }
+      .text { fill: #102033; font-family: Arial, Helvetica, sans-serif; }
+      .muted { fill: #5f6f86; font-family: Arial, Helvetica, sans-serif; }
+      .line { stroke: #2563eb; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#2563eb" />
+    </marker>
+  </defs>
+  <rect class="bg" width="1100" height="520" rx="24" />
+  <text class="text" x="60" y="70" font-size="34" font-weight="700">Service Portal Architecture</text>
+  <text class="muted" x="60" y="105" font-size="18">Deployment-ready full-stack structure</text>
+
+  <rect class="card" x="70" y="165" width="260" height="190" rx="16" />
+  <circle class="primary" cx="112" cy="210" r="20" />
+  <text fill="#ffffff" x="105" y="218" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">1</text>
+  <text class="text" x="145" y="216" font-size="24" font-weight="700">React Frontend</text>
+  <text class="muted" x="100" y="260" font-size="17">Login, dashboards, forms</text>
+  <text class="muted" x="100" y="288" font-size="17">Role-based navigation</text>
+  <text class="muted" x="100" y="316" font-size="17">Runs on localhost:3000</text>
+
+  <rect class="card" x="420" y="165" width="260" height="190" rx="16" />
+  <circle class="green" cx="462" cy="210" r="20" />
+  <text fill="#ffffff" x="455" y="218" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">2</text>
+  <text class="text" x="495" y="216" font-size="24" font-weight="700">Django API</text>
+  <text class="muted" x="450" y="260" font-size="17">REST endpoints</text>
+  <text class="muted" x="450" y="288" font-size="17">JWT authentication</text>
+  <text class="muted" x="450" y="316" font-size="17">Runs on 127.0.0.1:8000</text>
+
+  <rect class="card" x="770" y="165" width="260" height="190" rx="16" />
+  <circle class="amber" cx="812" cy="210" r="20" />
+  <text fill="#ffffff" x="805" y="218" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">3</text>
+  <text class="text" x="845" y="216" font-size="24" font-weight="700">Database</text>
+  <text class="muted" x="800" y="260" font-size="17">SQLite for local setup</text>
+  <text class="muted" x="800" y="288" font-size="17">MySQL-ready settings</text>
+  <text class="muted" x="800" y="316" font-size="17">Stores users and requests</text>
+
+  <path class="line" d="M330 260 H405" />
+  <path class="line" d="M680 260 H755" />
+  <text class="muted" x="352" y="240" font-size="15">JWT</text>
+  <text class="muted" x="705" y="240" font-size="15">ORM</text>
+
+  <rect x="70" y="405" width="960" height="48" rx="12" fill="#e8eefc" />
+  <text class="text" x="95" y="436" font-size="18" font-weight="700">Deployable package:</text>
+  <text class="muted" x="275" y="436" font-size="18">backend/ + frontend/ + README + documentation + local database seed support</text>
+</svg>

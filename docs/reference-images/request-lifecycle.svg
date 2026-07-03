@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+  <title id="title">Service Request Lifecycle</title>
+  <desc id="desc">Service requests move from open to assigned, in progress, resolved, and closed. Resolved requests can be reopened to in progress.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f5f7fb; }
+      .node { fill: #ffffff; stroke: #d8e0ee; stroke-width: 2; }
+      .text { fill: #102033; font-family: Arial, Helvetica, sans-serif; }
+      .muted { fill: #5f6f86; font-family: Arial, Helvetica, sans-serif; }
+      .line { stroke: #2563eb; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+      .return { stroke: #d97706; stroke-width: 4; fill: none; marker-end: url(#arrow2); stroke-dasharray: 8 8; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#2563eb" />
+    </marker>
+    <marker id="arrow2" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#d97706" />
+    </marker>
+  </defs>
+  <rect class="bg" width="1100" height="520" rx="24" />
+  <text class="text" x="60" y="70" font-size="34" font-weight="700">Service Request Lifecycle</text>
+  <text class="muted" x="60" y="105" font-size="18">Backend validation enforces allowed transitions and required resolution notes</text>
+
+  <rect class="node" x="70" y="215" width="150" height="90" rx="16" />
+  <text class="text" x="112" y="268" font-size="24" font-weight="700">Open</text>
+
+  <rect class="node" x="285" y="215" width="150" height="90" rx="16" />
+  <text class="text" x="315" y="268" font-size="24" font-weight="700">Assigned</text>
+
+  <rect class="node" x="500" y="215" width="150" height="90" rx="16" />
+  <text class="text" x="522" y="255" font-size="22" font-weight="700">In</text>
+  <text class="text" x="535" y="282" font-size="22" font-weight="700">Progress</text>
+
+  <rect class="node" x="715" y="215" width="150" height="90" rx="16" />
+  <text class="text" x="748" y="268" font-size="24" font-weight="700">Resolved</text>
+
+  <rect class="node" x="930" y="215" width="150" height="90" rx="16" />
+  <text class="text" x="965" y="268" font-size="24" font-weight="700">Closed</text>
+
+  <path class="line" d="M220 260 H270" />
+  <path class="line" d="M435 260 H485" />
+  <path class="line" d="M650 260 H700" />
+  <path class="line" d="M865 260 H915" />
+  <path class="line" d="M145 215 C145 150 575 150 575 200" />
+  <path class="return" d="M790 305 C790 380 575 380 575 320" />
+
+  <text class="muted" x="360" y="145" font-size="16">Admin may directly start assigned work</text>
+  <text class="muted" x="610" y="395" font-size="16">Client/admin can reopen resolved work</text>
+  <rect x="70" y="405" width="960" height="48" rx="12" fill="#e8eefc" />
+  <text class="text" x="95" y="436" font-size="18" font-weight="700">Rule:</text>
+  <text class="muted" x="150" y="436" font-size="18">Moving to Resolved requires non-empty resolution notes.</text>
+</svg>
